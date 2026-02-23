@@ -18,6 +18,8 @@ export class LibroService {
     return this.http.post<Libro>(`${this.api}?autorId=${autorId}`, libro);
   }
 
+
+  //Codigo de comandos
   eliminar(id: number) {
     return this.http.delete(`${this.api}/${id}`);
   }
