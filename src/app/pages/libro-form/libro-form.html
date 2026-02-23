@@ -1,0 +1,13 @@
+<h2>Registro de Libro</h2>
+
+<input [(ngModel)]="titulo" placeholder="Título"><br>
+<input [(ngModel)]="isbn" placeholder="ISBN"><br>
+<input type="number" [(ngModel)]="precio" placeholder="Precio"><br>
+
+<select [(ngModel)]="autorId">
+  <option *ngFor="let autor of autores" [value]="autor.id">
+    {{autor.nombre}}
+  </option>
+</select><br>
+
+<button (click)="guardar()">Guardar</button>
